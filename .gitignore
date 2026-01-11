@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+instance/
+.webassets-cache
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+*.log
+user_data/data/
+config_*.json
+!config_bitunix.json
+!config_alpaca.json
+!config_oanda.json
+# Keep the config files but warn to replace keys

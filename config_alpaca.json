@@ -1,0 +1,30 @@
+{
+    "max_open_trades": 5,
+    "stake_currency": "USD",
+    "stake_amount": 100,
+    "tradable_balance_ratio": 0.99,
+    "fiat_display_currency": "USD",
+    "timeframe": "1h",
+    "dry_run": true,
+    "dry_run_wallet": 10000,
+    "exchange": {
+        "name": "alpaca",
+        "key": "REPLACE_WITH_YOUR_ALPACA_KEY",
+        "secret": "REPLACE_WITH_YOUR_ALPACA_SECRET",
+        "pair_whitelist": [
+            "AAPL/USD",
+            "SPY/USD",
+            "TSLA/USD",
+            "MSFT/USD",
+            "NVDA/USD"
+        ],
+        "pair_blacklist": []
+    },
+    "pairlists": [
+        {
+            "method": "StaticPairList"
+        }
+    ],
+    "bot_name": "freqtrade_alpaca_stocks",
+    "initial_state": "running"
+}

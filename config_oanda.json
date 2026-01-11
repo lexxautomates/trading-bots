@@ -1,0 +1,29 @@
+{
+    "max_open_trades": 2,
+    "stake_currency": "USD",
+    "stake_amount": 100,
+    "tradable_balance_ratio": 0.99,
+    "fiat_display_currency": "USD",
+    "timeframe": "5m",
+    "dry_run": true,
+    "dry_run_wallet": 1000,
+    "exchange": {
+        "name": "oanda",
+        "key": "REPLACE_WITH_YOUR_OANDA_KEY",
+        "secret": "REPLACE_WITH_YOUR_OANDA_SECRET",
+        "pair_whitelist": [
+            "EUR/USD",
+            "GBP/USD",
+            "USD/JPY",
+            "AUD/USD"
+        ],
+        "pair_blacklist": []
+    },
+    "pairlists": [
+        {
+            "method": "StaticPairList"
+        }
+    ],
+    "bot_name": "freqtrade_oanda_forex",
+    "initial_state": "running"
+}
